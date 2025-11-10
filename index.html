@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<!--
+  Project: Dogs, JavaScript & An API – Fetch, Promises & Async/Await
+  AI Assist: ChatGPT (used for initial scaffolding & comments)
+  Notes: All images come from the public Dog CEO API (https://dog.ceo/)
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Doggo Gallery 🐶</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>Doggo Gallery 🐶</h1>
+    <p class="sub">Browse breeds, fetch images, and play a slideshow.</p>
+  </header>
+
+  <main class="container">
+    <section class="controls">
+      <label for="breedSelect">Breed</label>
+      <select id="breedSelect" aria-label="Select a dog breed"></select>
+
+      <button id="loadBtn" class="btn primary" autofocus>Fetch Images</button>
+      <button id="prevBtn" class="btn">Prev</button>
+      <button id="nextBtn" class="btn">Next</button>
+      <button id="playBtn" class="btn success">Play</button>
+      <button id="pauseBtn" class="btn danger">Pause</button>
+    </section>
+
+    <section class="stage" aria-live="polite">
+      <img id="photo" alt="Dog image" />
+      <div id="caption" class="caption"></div>
+    </section>
+
+    <section class="thumbs" id="thumbs" aria-label="Thumbnails"></section>
+
+    <section class="status">
+      <pre id="statusBox">Ready.</pre>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <small>
+      Images via the public <a target="_blank" rel="noopener" href="https://dog.ceo/dog-api/">Dog CEO API</a>.
+      Tutorial inspiration: Brad Schiff. Credits and license in README.md / LICENSE.
+    </small>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

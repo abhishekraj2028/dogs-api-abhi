@@ -1,0 +1,56 @@
+/* Basic, readable, and responsive UI per assignment */
+:root { --bg:#f7f9fb; --card:#fff; --muted:#6b7280; --shadow:0 10px 30px rgba(0,0,0,.08); }
+
+* { box-sizing: border-box; }
+html,body { height: 100%; }
+body {
+  margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background: var(--bg); color: #111827;
+}
+
+.header, .footer { text-align: center; padding: 1rem; }
+.sub { color: var(--muted); margin-top: -.25rem; }
+
+.container {
+  max-width: 980px; margin: 0 auto; padding: 1rem;
+}
+
+.controls {
+  display: grid; gap: .5rem; grid-template-columns: 1fr auto auto auto auto auto;
+  align-items: center; background: var(--card); padding: .75rem; border-radius: 14px; box-shadow: var(--shadow);
+}
+.controls label { color: var(--muted); }
+.controls select { padding: .5rem; }
+
+.btn {
+  border: 0; padding: .6rem .9rem; border-radius: 10px; cursor: pointer; background: #e5e7eb;
+}
+.btn.primary { background: #2563eb; color: #fff; }
+.btn.success { background: #059669; color: #fff; }
+.btn.danger  { background: #dc2626; color: #fff; }
+
+.stage {
+  margin-top: 1rem; background: var(--card); border-radius: 14px; box-shadow: var(--shadow);
+  padding: .75rem; display: grid; gap: .5rem; justify-items: center;
+}
+.stage img {
+  width: 100%; max-height: 520px; object-fit: contain; border-radius: 12px; background: #0f172a;
+}
+.caption { color: var(--muted); }
+
+.thumbs {
+  margin-top: 1rem; display: grid; gap: .5rem;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+}
+.thumbs img {
+  width: 100%; height: 90px; object-fit: cover; border-radius: 10px; opacity: .85; cursor: pointer;
+  border: 2px solid transparent;
+}
+.thumbs img.active { border-color: #2563eb; opacity: 1; }
+
+.status pre {
+  white-space: pre-wrap; background: #0f172a; color: #e5e7eb; padding: .75rem; border-radius: 12px;
+  overflow: auto;
+}
+
+.footer small a { color: inherit; }
